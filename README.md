@@ -1,2 +1,2 @@
 # python_learning
-i wanna learn python in 60  days
+A 60-day Python learning journey covering fundamentals, problem-solving, data structures, functions, OOP, and mini projects.
